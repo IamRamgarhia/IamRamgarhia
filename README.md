@@ -1,7 +1,4 @@
 <div align="center">
-
-<img src="https://avatars.githubusercontent.com/u/3993100?v=4" width="120" style="border-radius: 50%;" alt="Prince Ramgarhia"/>
-
 # Hey, I'm Prince Ramgarhia 👋
 
 ### Independent developer building **free, open-source tools** that replace expensive subscription software.
