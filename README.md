@@ -1,92 +1,64 @@
 <div align="center">
-# Hey, I'm Prince Ramgarhia 👋
 
-### Independent developer building **free, open-source tools** that replace expensive subscription software.
+# Prince Ramgarhia
 
-📍 Batala, Punjab, India 🇮🇳 · 🌐 [dicecodes.com](https://dicecodes.com) · 📧 [Contact@dicecodes.com](mailto:Contact@dicecodes.com)
+**Free, open-source software for small businesses, built to replace paid subscriptions.**
 
-[![Profile views](https://komarev.com/ghpvc/?username=IamRamgarhia&color=7c3aed&style=flat-square&label=profile+views)](https://github.com/IamRamgarhia)
-[![Followers](https://img.shields.io/github/followers/IamRamgarhia?style=flat-square&color=blue&label=followers)](https://github.com/IamRamgarhia)
-[![Stars](https://img.shields.io/github/stars/IamRamgarhia?style=flat-square&color=yellow&label=total+stars)](https://github.com/IamRamgarhia)
+[dicecodes.com](https://dicecodes.com) · [Contact@dicecodes.com](mailto:Contact@dicecodes.com) · Batala, Punjab, India
 
-</div>
-
----
-
-## 💡 What I work on
-
-> **Mission:** make pro-grade creative tooling permanently free for everyone.
-> Solo-built. No VC. No growth team. Just one developer.
-
-I build software that **replaces $300-$2000/year SaaS tools** with free, self-hostable alternatives. Everything I ship is MIT-licensed, runs locally, and respects your privacy — no telemetry, no accounts, no cloud lock-in.
-
----
-
-## 🛠️ Featured projects
-
-### 🎨 [Free AI Watermark Remover](https://github.com/IamRamgarhia/free-ai-watermark-remover)
-**Replaces:** Watermark removal services ($10-30/month)
-**Tech:** ONNX Runtime Web + MI-GAN, runs entirely in browser
-Remove watermarks from AI-generated images (Gemini, DALL·E, Midjourney) and short videos — 100% client-side, installable as PWA.
-[**🚀 Live demo →**](https://iamramgarhia.github.io/free-ai-watermark-remover/)
-
-### 🧾 [Free GST Billing Software](https://github.com/IamRamgarhia/Free-GST-Billing-Software)
-**Replaces:** TallyPrime, Zoho Books (₹6000-30,000/year)
-**Tech:** JavaScript, offline-first
-The only GST invoicing software you'll never have to pay for. Supports multiple tax types, fully offline.
-
-### 🔍 [SEO Tool](https://github.com/IamRamgarhia/SEO-Tool)
-**Replaces:** SEMrush, Ahrefs, Moz ($300-770/month)
-**Tech:** TypeScript, AI-powered
-150+ SEO tools — audits, rank tracking, keyword research. Self-hosted alternative to commercial platforms.
-
-### ⚡ [AdForge](https://github.com/IamRamgarhia/AdForge)
-**Tech:** TypeScript
-Open-source ad creative builder.
-
----
-
-## 🧰 Tech stack
-
-**Languages:** JavaScript, TypeScript, Python, HTML/CSS
-**Frontend:** Vanilla JS, React, PWAs, Service Workers, WebAssembly
-**AI/ML:** ONNX Runtime, ONNX Runtime Web, PyTorch, browser-based ML
-**Backend:** Node.js, REST APIs
-**Tools:** Git, GitHub Actions, VSCode
-
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![ONNX](https://img.shields.io/badge/-ONNX-005CED?style=flat-square&logo=onnx&logoColor=white)
-![PWA](https://img.shields.io/badge/-PWA-7c3aed?style=flat-square&logo=pwa&logoColor=white)
-![WebAssembly](https://img.shields.io/badge/-WebAssembly-654FF0?style=flat-square&logo=webassembly&logoColor=white)
-
----
-
-## 📊 GitHub stats
-
-<div align="center">
-
-![](https://github-readme-stats.vercel.app/api?username=IamRamgarhia&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=IamRamgarhia&theme=tokyonight&hide_border=true&layout=compact)
+[![Total stars](https://img.shields.io/github/stars/IamRamgarhia?style=flat-square&color=f5b301&label=stars%20across%20my%20projects)](https://github.com/IamRamgarhia?tab=repositories&sort=stargazers)
+[![Followers](https://img.shields.io/github/followers/IamRamgarhia?style=flat-square&color=2563eb&label=followers)](https://github.com/IamRamgarhia?tab=followers)
 
 </div>
 
----
+I'm a solo developer under the name **DiceCodes**. I build tools that shop owners, freelancers and small agencies can use for free, forever: no subscription, no account, and your data stays on your own computer.
 
-## 🤝 Let's connect
+## Free GST Billing Software
 
-- 🌐 **Website:** [dicecodes.com](https://dicecodes.com)
-- 📧 **Email:** [Contact@dicecodes.com](mailto:Contact@dicecodes.com)
-- 💖 **Sponsor my work:** [github.com/sponsors/IamRamgarhia](https://github.com/sponsors/IamRamgarhia)
-- ₹ **UPI (India):** `princeramgarhiaa-1@okaxis`
+[![Stars](https://img.shields.io/github/stars/IamRamgarhia/Free-GST-Billing-Software?style=flat-square&color=f5b301)](https://github.com/IamRamgarhia/Free-GST-Billing-Software/stargazers)
+[![Latest release](https://img.shields.io/github/v/release/IamRamgarhia/Free-GST-Billing-Software?style=flat-square&color=16a34a&label=latest)](https://github.com/IamRamgarhia/Free-GST-Billing-Software/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/IamRamgarhia/Free-GST-Billing-Software/total?style=flat-square&color=2563eb)](https://github.com/IamRamgarhia/Free-GST-Billing-Software/releases)
+[![License](https://img.shields.io/badge/license-MIT-64748b?style=flat-square)](https://github.com/IamRamgarhia/Free-GST-Billing-Software/blob/main/LICENSE)
 
----
+A free Tally alternative for Indian businesses. GST invoices, quotations, purchases, stock, payments, GSTR-1 and GSTR-3B, all offline on your own PC, with a new update every Saturday.
 
-<div align="center">
+**[Download for Windows](https://github.com/IamRamgarhia/Free-GST-Billing-Software/releases/latest)** · [User guide](https://dicecodes.com/free-gst-software-documentation/) · [Ask for a feature](https://github.com/IamRamgarhia/Free-GST-Billing-Software/issues)
 
-### 💬 _If any of my tools saved you money, star the repo — it's free and helps others find it._
+## More free tools
 
-**Made with ❤️ in India 🇮🇳**
+#### SEO and marketing
 
-</div>
+| Project | What it does | Instead of | Stars |
+|---|---|---|---|
+| [All-In-One Free SEO Tool](https://github.com/IamRamgarhia/All-In-One-Free-SEO-Tool) | 96 SEO tools: site audits, rank tracking, keyword research, AI search visibility, white-label reports. Self-hosted. | Ahrefs, Semrush, Moz | ![](https://img.shields.io/github/stars/IamRamgarhia/All-In-One-Free-SEO-Tool?style=flat-square&color=f5b301&label=%E2%98%85) |
+| [OpenAdKit](https://github.com/IamRamgarhia/OpenAdKit-Open-Source-AI-Marketing-Tool) | AI ad generator for Google, Meta, Instagram, TikTok, LinkedIn, YouTube and X. Runs in your browser with your own AI key. | Jasper, AdCreative, Copy.ai | ![](https://img.shields.io/github/stars/IamRamgarhia/OpenAdKit-Open-Source-AI-Marketing-Tool?style=flat-square&color=f5b301&label=%E2%98%85) |
+| [BlogPilot](https://github.com/IamRamgarhia/BlogPilot-Open-Source-AI-SEO-Content-Studio) | AI SEO content studio: 39 modules, from research to a finished article. Self-hosted. | Surfer, Clearscope, MarketMuse | ![](https://img.shields.io/github/stars/IamRamgarhia/BlogPilot-Open-Source-AI-SEO-Content-Studio?style=flat-square&color=f5b301&label=%E2%98%85) |
+
+#### WordPress plugins
+
+| Plugin | What it does | Stars |
+|---|---|---|
+| [DiceStack](https://github.com/IamRamgarhia/dicestack-security-speed-seo-tools) | 170+ switch-on tools for security, speed and SEO in one plugin. [On WordPress.org](https://wordpress.org/plugins/dicestack/) | ![](https://img.shields.io/github/stars/IamRamgarhia/dicestack-security-speed-seo-tools?style=flat-square&color=f5b301&label=%E2%98%85) |
+| [Open Migration](https://github.com/IamRamgarhia/open-migration-unlimited-site-transfer-backup) | Move, clone and back up a site with no upload size limit. | ![](https://img.shields.io/github/stars/IamRamgarhia/open-migration-unlimited-site-transfer-backup?style=flat-square&color=f5b301&label=%E2%98%85) |
+| [AI Blog Writer](https://github.com/IamRamgarhia/dicecodes-ai-blog-writer) | Researches, writes in your voice and scores each post. Your own AI key, no credits. [On WordPress.org](https://wordpress.org/plugins/dicecodes-ai-blog-writer/) | ![](https://img.shields.io/github/stars/IamRamgarhia/dicecodes-ai-blog-writer?style=flat-square&color=f5b301&label=%E2%98%85) |
+| [DiceBar](https://github.com/IamRamgarhia/dicebar-wordpress-click-to-call-footer-bar) | A mobile bottom bar with call, WhatsApp and directions buttons. [On WordPress.org](https://wordpress.org/plugins/dicebar/) | ![](https://img.shields.io/github/stars/IamRamgarhia/dicebar-wordpress-click-to-call-footer-bar?style=flat-square&color=f5b301&label=%E2%98%85) |
+
+#### Utilities
+
+| Project | What it does | Stars |
+|---|---|---|
+| [Free AI Watermark Remover](https://github.com/IamRamgarhia/free-ai-watermark-remover) | Removes watermarks from images and short videos, inside your browser. Nothing is uploaded. [Try it](https://iamramgarhia.github.io/free-ai-watermark-remover/) | ![](https://img.shields.io/github/stars/IamRamgarhia/free-ai-watermark-remover?style=flat-square&color=f5b301&label=%E2%98%85) |
+| [AI Cache Cleaner](https://github.com/IamRamgarhia/AICacheCleaner) | Frees disk space taken by Claude Desktop, Cursor, Ollama, npm and pip caches on Windows, with one-click restore. | ![](https://img.shields.io/github/stars/IamRamgarhia/AICacheCleaner?style=flat-square&color=f5b301&label=%E2%98%85) |
+
+## How I build
+
+- **Free for good.** Open source, with no paid version and no locked features.
+- **Your data stays with you.** Where a tool can run on your own computer or in your browser, it does.
+- **Built in public.** Requests come in as GitHub issues, and every reply says when the fix ships.
+
+<sub>JavaScript · TypeScript · React · Node.js · PHP / WordPress · ONNX Runtime Web</sub>
+
+## Support the work
+
+If a tool saved you money, a ⭐ on its repo helps others find it.
+In India you can also support it by UPI: `princeramgarhiaa-1@okaxis`.
