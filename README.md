@@ -24,7 +24,13 @@ A free Tally alternative for Indian businesses. GST invoices, quotations, purcha
 
 **[Download for Windows](https://github.com/IamRamgarhia/Free-GST-Billing-Software/releases/latest)** · [User guide](https://dicecodes.com/free-gst-software-documentation/) · [Ask for a feature](https://github.com/IamRamgarhia/Free-GST-Billing-Software/issues)
 
-## More free tools
+## All my free tools
+
+#### Business and billing
+
+| Project | What it does | Instead of | Stars |
+|---|---|---|---|
+| [Free GST Billing Software](https://github.com/IamRamgarhia/Free-GST-Billing-Software) | GST invoices, quotations, purchases, stock, payments, GSTR-1 and GSTR-3B. Offline on your PC, Windows Setup included. [User guide](https://dicecodes.com/free-gst-software-documentation/) | Tally, Vyapar, Zoho Books | ![](https://img.shields.io/github/stars/IamRamgarhia/Free-GST-Billing-Software?style=flat-square&color=f5b301&label=%E2%98%85) |
 
 #### SEO and marketing
 
